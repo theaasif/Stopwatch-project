@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: black;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  background: linear-gradient(
+    to right,
+    rgba(81, 79, 79, 0.966),
+    rgba(53, 51, 51, 0.812),
+    rgba(43, 39, 39, 0.375),
+    rgba(41, 40, 40, 0.916)
+  );
+  height: 20rem;
+  width: 35rem;
+  border-radius: 10px;
+  box-shadow: 0px 0px 15px white;
+}
+.count {
+  padding: 2rem 5rem;
+  background: black;
+  margin: 2rem;
+  border-radius: 15px;
+  color: white;
+
+  text-align: center;
+  font-size: 5rem;
+  border: 1px solid rgb(150, 149, 149);
+}
+.stopwatch-btn {
+  text-align: center;
+}
+.btn {
+  font-size: 1.2rem;
+  margin: 0.1rem;
+  height: 4rem;
+  width: 4rem;
+  border-radius: 50%;
+  color: white;
+  transition: 0.3s;
+}
+.start {
+  background-color: rgb(30, 226, 30);
+  border: 2px solid rgb(251, 242, 242);
+  box-shadow: 0px 0px 25px rgba(30, 214, 30, 0.874);
+}
+.stop {
+  background-color: rgba(250, 68, 27, 0.951);
+  border: 2px solid rgb(251, 242, 242);
+  box-shadow: 0px 0px 25px rgba(238, 51, 23, 0.882);
+}
+.reset {
+  background-color: rgba(236, 140, 14, 0.944);
+  border: 2px solid rgb(251, 242, 242);
+  box-shadow: 0px 0px 25px rgba(225, 120, 8, 0.874);
+}
+.btn:hover {
+  transform: scale(1.1);
+}
+
+.start:hover {
+  background-color: rgb(20, 251, 20);
+  border: 2px solid rgb(251, 242, 242);
+  box-shadow: 0px 0px 25px rgba(95, 234, 95, 0.874);
+}
+.stop:hover {
+  background-color: rgba(250, 81, 43, 0.951);
+  border: 2px solid rgb(251, 242, 242);
+  box-shadow: 0px 0px 25px rgba(244, 91, 67, 0.882);
+}
+.reset:hover {
+  background-color: rgba(251, 158, 37, 0.944);
+  border: 2px solid rgb(251, 242, 242);
+  box-shadow: 0px 0px 25px rgba(242, 161, 74, 0.874);
+}
